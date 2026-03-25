@@ -1,0 +1,7 @@
+{
+    "css.lint.unknownAtRules": "warning",
+    "[css]": {
+        "editor.defaultFormatter": "stylelint.vscode-stylelint"
+    },
+    "css.validate": false
+}
