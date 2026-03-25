@@ -3,7 +3,7 @@
 @theme {
     --color-pixl: #ECA749;
     --color-pixl-light: #EEE;
-    --color-pixl-dark: #333;
+    --color-pixl-dark: #090909;
 
     --font-pixl: 'Departure Mono', monospace;
     --default-font-family: var(--font-pixl);
