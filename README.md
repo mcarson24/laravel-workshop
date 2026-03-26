@@ -1,4 +1,4 @@
-# Laravel Workshop`
+# Laravel Workshop
 
 Following along with the [Laravel Workshop](https://laracasts.com/series/the-laravel-workshop) course on [Laracasts](https://laracasts.com/).
 
