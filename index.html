@@ -7,17 +7,17 @@
     <title>PIXL</title>
     <link rel="stylesheet" href="styles.css">
 </head>
-<body class="bg-pixl-dark text-pixl-light h-dvh w-full overflow-clip relative">
-    <div class="absolute inset-0 overflow-clip"> <!-- Background Image -->
+<body class="bg-pixl-dark text-pixl-light h-dvh w-full md:overflow-clip relative flex flex-col md:block">
+    <div class="fixed inset-0 overflow-clip"> <!-- Background Image -->
         <img 
             src="/images/login-bg.png" 
             alt="Login Page Background" 
             class="absolute inset-y-0 left-[15%] h-full w-full object-cover opacity-30 mask-l-from-80%"
         >
     </div> 
-    <main class="grid place-items-center h-full isolate max-w-250 mx-auto px-8">
-        <div class="flex gap-16 justify-between items-center w-full">
-            <div> <!-- Left Panel -->
+    <main class="grow max-md:pt-16 grid place-items-center md:h-full isolate max-w-250 xl:max-w5xl mx-auto px-8">
+        <div class="flex flex-col md:flex-row gap-8 md:gap-16 justify-between items-center w-full">
+            <div> <!-- Logo and Word Stack Panel -->
                 <div class="flex gap-3 items-baseline">
                     <svg class="w-36" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 182 61" fill="none">
                         <path
@@ -54,7 +54,7 @@
                         ></path>
                         <path fill="#EEE" d="M181.499 50.416h-10.083V60.5h10.083V50.416Z"></path>
                     </svg>
-                    <div class="uppercase text-4xl text-pixl relative"> <!-- Word Stack -->
+                    <div aria-hidden="true" class="hidden md:block uppercase text-4xl text-pixl relative"> <!-- Word Stack -->
                         <div class="absolute flex flex-col gap-2 my-2 bottom-full opacity-20"> <!-- Top -->
                             <div class="flex flex-col gap-2 opacity-50">
                                 <p>Media</p>
@@ -92,11 +92,11 @@
                     </div>
                 </div>
             </div> 
-            <div class="w-80 max-w-full pb-16"> <!-- Right Panel -->
-                <h1 class="text-pixl text-3xl">
+            <div class="min-[360px]:w-72 sm:w-80 max-w-full pb-16"> <!-- Action Buttons Panel -->
+                <h1 class="text-center md:text-left text-pixl text-3xl">
                     A place for the cool squares.
                 </h1>  
-                <div class="flex flex-col gap-3 mt-16 w-64 text-center">
+                <div class="flex flex-col gap-3 mt-8 sm:mt-12 md:mt-16 md:w-68 text-center">
                     <a 
                         class="bg-pixl-dark/50 border hover:bg-pixl-dark/60 active:bg-pixl-dark/75 border-pixl/50 hover:border-pixl/60 active:border-pixl/75 px-4 py-1.5 text-pixl" 
                         href="#"
@@ -116,7 +116,7 @@
                     >
                         Create an Account
                     </a>
-                    <p class="text-sm mt-20 text-left">Already have an account?</p>
+                    <p class="text-sm mt-10 sm:mt-12 md:mt-20 text-left">Already have an account?</p>
                     <a 
                         class="bg-pixl border border-transparent hover:bg-pixl/90 active:bg-pixl/95 px-4 py-1.5 text-pixl-dark" 
                         href="#"
@@ -127,13 +127,30 @@
             </div>
         </div>
     </main>
-    <footer class="fixed bottom-0 inset-x-0 pb-3">
-        <div class="flex flex-col gap-1.5 p-4 items-center text-pixl">
-            <p>All Rights Reserved. Pixl Media For Everyone</p>
+    <footer class="relative md:fixed md:bottom-0 md:inset-x-0 pb-3">
+        <div class="flex flex-col gap-1.5 p-4 items-center text-center text-pixl">
+            <p>All Rights Reserved. Pixl Media For Everyone*</p>
             <p class="opacity-50 text-sm">*except for badgers...they're $&A*holes.</p>
         </div>
-        <!-- white noise -->
-        <div class="absolute bottom-0 h-4 inset-x-0 bg-[url(/images/white-noise.gif)]"></div>
+        <div class="absolute bottom-0 h-4 inset-x-0 bg-[url(/images/white-noise.gif)]"></div> <!-- white noise -->
+        <svg
+            class="w-7 absolute right-4 bottom-8 grayscale max-sm:hidden"
+            viewBox="0 0 29 43"
+            mlns="http://www.w3.org/2000/svg"
+            ill="none"
+        >
+        <g fill="#ECA749" opacity=".5" style="mix-blend-mode: luminosity">
+          <path
+            d="M7.058 0H0v7.058h7.058V0Zm0 7.058H0v7.059h7.058V7.058ZM28.234 0h-7.058v7.058h7.058V0Zm0 7.059h-7.058v7.058h7.058V7.059ZM7.058 28.233H0v7.059h7.058v-7.059Z"
+          ></path>
+          <path
+            d="M7.058 35.291H0v7.059h7.058v-7.06Zm21.176-7.058h-7.058v7.059h7.058v-7.059Z"
+          ></path>
+          <path
+            d="M28.234 35.291h-7.058v7.059h7.058v-7.06ZM14.117 21.175H7.059v7.058h7.058v-7.058Zm7.058-7.058h-7.058v7.058h7.058v-7.058Zm-7.058 0H7.059v7.058h7.058v-7.059Zm7.058 7.058h-7.058v7.058h7.058v-7.058Z"
+          ></path>
+        </g>
+      </svg>
     </footer>
 </body>
 </html>
