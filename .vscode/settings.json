@@ -3,5 +3,7 @@
     "[css]": {
         "editor.defaultFormatter": "stylelint.vscode-stylelint"
     },
-    "css.validate": false
+    "css.validate": false,
+    "editor.defaultFormatter": "esbenp.prettier-vscode",
+    "html.format.enable": false
 }
